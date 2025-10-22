@@ -1,0 +1,5 @@
+{
+  "name": "AI Grading Assistant",
+  "description": "An intelligent grading system that uses AI to evaluate handwritten student answer sheets against a question paper and an answer key, providing detailed feedback and scores.",
+  "requestFramePermissions": []
+}
